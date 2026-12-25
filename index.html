@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Paper Magic: the MinaLima editions of Harry Potter</title>
+  <meta name="description" content="An unofficial scroll film about the MinaLima illustrated editions of Harry Potter. The books open and their paper engineering comes to life." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="/media/film/d/0000.avif" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body data-book="0">
+  <header class="top">
+    <a class="mark" href="#stage">Paper Magic</a>
+    <nav class="books" aria-label="Books">
+      <a href="#s02" data-nav="1"><span class="num">I</span><span class="name">Sorcerer’s Stone</span></a>
+      <a href="#s04" data-nav="2"><span class="num">II</span><span class="name">Chamber of Secrets</span></a>
+      <a href="#s05" data-nav="3"><span class="num">III</span><span class="name">Prisoner of Azkaban</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- One pinned scene: the film plays on scroll (src/main.ts). Each text block shows between its data-from and data-to clips. -->
+    <section id="stage" class="stage" aria-label="Film: the books come to life">
+      <canvas class="seq" aria-hidden="true"></canvas>
+      <div class="hero-copy">
+        <h1 class="hero-title"><span class="line">After</span><span class="line">lights out</span></h1>
+        <p class="hero-lede">Every Hogwarts student knows the rule: no wandering after dark. These three books never learned it. Open one and see what it has been hiding.</p>
+      </div>
+      <p class="scroll-hint"><span class="hint-line"></span><span class="hint-text">Scroll to begin</span></p>
+      <article class="book-copy" id="s02" data-from="c03" data-to="c06">
+        <span class="roman" aria-hidden="true">I</span>
+        <h2>The Sorcerer’s Stone</h2>
+        <p class="year">MinaLima Edition, 2020</p>
+        <p>Where it all began. Turn the cover slowly: this book has waited eleven years to tell you something. Not all of its pages stay flat.</p>
+      </article>
+      <article class="book-copy" id="s04" data-from="c08" data-to="c10">
+        <span class="roman" aria-hidden="true">II</span>
+        <h2>The Chamber of Secrets</h2>
+        <p class="year">MinaLima Edition, 2021</p>
+        <p>The second year is never quiet. Whispers in the walls, a warning from an unlikely friend, and pages best handled with care.</p>
+      </article>
+      <article class="book-copy" id="s05" data-from="c12" data-to="c14">
+        <span class="roman" aria-hidden="true">III</span>
+        <h2>The Prisoner of Azkaban</h2>
+        <p class="year">MinaLima Edition, 2023</p>
+        <p>The darkest of the three, and the cleverest. Some nights are worth living twice. Read slowly: this one likes to change the ending.</p>
+      </article>
+      <div class="outro">
+        <p class="outro-line">Every page is a marvel.</p>
+        <p class="outro-fine">An unofficial fan tribute, not affiliated with MinaLima, Bloomsbury, Scholastic or Warner Bros. Harry Potter © J.K. Rowling.</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="grain" aria-hidden="true"></div>
+  <canvas class="sparks" aria-hidden="true"></canvas>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
